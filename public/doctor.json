@@ -1,0 +1,46 @@
+{
+  "name": "Dr. Emily Chen, MD",
+  "specialties": ["Internal Medicine, Cardiology"],
+  "location": "New York, NY, Manhattan Health Associates",
+  "phone": "(212) 555-7890",
+  "email": "drchen@gmail.com",
+  "languages": ["English (Native)", "Spanish (Fluent)"],
+  "rating": {
+    "overall": 4.8,
+    "reviews": 38,
+    "waitTime": 4.63,
+    "bedsideManner": 4.19,
+    "clearExplanations": 4.74
+  },
+  "aiSummary": "Dr. Emily Chen is praised for professionalism, empathy, and clear explanations. Patients value her cardiology expertise and easy booking. Some note rare communication delays.",
+  "visitReasons": [
+    { "reason": "Hypertension Management", "percent": 35 },
+    { "reason": "Preventive Cardiology", "percent": 25 },
+    { "reason": "Heart Failure Monitoring", "percent": 22 },
+    { "reason": "Chest Pain Evaluation", "percent": 18 }
+  ],
+  "activities": [
+    { "label": "Research", "percent": 47 },
+    { "label": "Conferences", "percent": 24 },
+    { "label": "Teaching", "percent": 16 },
+    { "label": "Publications", "percent": 10 },
+    { "label": "Other", "percent": 3 }
+  ],
+  "appointments": {
+    "dates": [
+      "2025-06-22",
+      "2025-06-23",
+      "2025-06-24",
+      "2025-06-25",
+      "2025-06-26"
+    ],
+    "times": [
+      "9:00 AM",
+      "10:00 AM",
+      "11:00 AM",
+      "12:00 PM",
+      "1:00 PM",
+      "2:00 PM"
+    ]
+  }
+}
